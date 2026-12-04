@@ -5,53 +5,8 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="45118861-4ded-45c7-8de9-9a3d6d46e46f" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/alchemy.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/postman/Python/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/postman/Python/.idea/misc.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/postman/Python/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/postman/Python/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/postman/Python/10_problem.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/postman/Python/classes.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/postman/Python/conditional.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/postman/Python/deep_dictionary.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/postman/Python/dictionary.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/postman/Python/encapculation_practice.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/postman/Python/encapsulation.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/postman/Python/final_funtion.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/postman/Python/function.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/postman/Python/function_argument.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/postman/Python/indentation.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/postman/Python/inherit_practice.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/postman/Python/inheritance.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/postman/Python/input.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/postman/Python/list.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/postman/Python/list_elements.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/postman/Python/list_operation.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/postman/Python/list_organization.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/postman/Python/main.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/postman/Python/moduls.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/postman/Python/nesting.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/postman/Python/numbers.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/postman/Python/practice_list.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/postman/Python/project/.python-version" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/postman/Python/project/README.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/postman/Python/project/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/postman/Python/project/pyproject.toml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/postman/Python/project/src/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/postman/Python/project/src/project/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/postman/Python/project/src/project/main.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/postman/Python/project/src/project/pass_generator_1.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/postman/Python/project/uv.lock" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/postman/Python/range.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/postman/Python/returing.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/postman/Python/slicing_and_copying.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/postman/Python/special_things.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/postman/Python/stringgg.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/postman/Python/tuples.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/postman/Python/while_iterator.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/postman/Python/while_loop.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/Fast Api.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/Fast Api.iml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/alchemy.py" beforeDir="false" afterPath="$PROJECT_DIR$/alchemy.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -80,30 +35,30 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "Python.main.executor": "Run",
-    "Python.method.executor": "Run",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "codeWithMe.voiceChat.enabledByDefault": "false",
-    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
-    "git-widget-placeholder": "main",
-    "ignore.virus.scanning.warn.message": "true",
-    "junie.onboarding.icon.badge.shown": "true",
-    "last_opened_file_path": "C:/Users/walid/OneDrive/Desktop/works/FastApi",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "settings.editor.selected.configurable": "editor.preferences.fonts.default",
-    "to.speed.mode.migration.done": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Python.main.executor&quot;: &quot;Run&quot;,
+    &quot;Python.method.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/walid/OneDrive/Desktop/works/FastApi&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;editor.preferences.fonts.default&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="C:\Users\walid\OneDrive\Desktop\html\FastApi\postman" />
