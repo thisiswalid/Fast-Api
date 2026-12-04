@@ -5,46 +5,51 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="45118861-4ded-45c7-8de9-9a3d6d46e46f" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/project/api/deps.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/project/api/v1/api.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/project/api/v1/endpoints/auth.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/project/api/v1/endpoints/categories.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/project/api/v1/endpoints/customers.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/project/api/v1/endpoints/dashboard.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/project/api/v1/endpoints/invoices.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/project/api/v1/endpoints/invoices_item.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/project/api/v1/endpoints/products.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/project/api/v1/endpoints/users.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/project/core/config.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/project/core/database.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/project/core/security.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/project/main.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/project/models/base.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/project/models/category.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/project/models/customer.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/project/models/invoice.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/project/models/invoices_product.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/project/models/product.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/project/models/user.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/project/schemas/category.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/project/schemas/common.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/project/schemas/customer.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/project/schemas/dashboard.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/project/schemas/invoice.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/project/schemas/invoice_product.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/project/schemas/product.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/project/schemas/user.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/project/services/auth_service.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/project/services/category_service.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/project/services/common_services.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/project/services/customer_service.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/project/services/invoice_service.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/project/services/product_service.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/project/services/user_service.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/project/utils/email.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/project/utils/file_convertion.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/project/utils/paypal.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/project/utils/sms.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/alchemy.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/postman/Python/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/postman/Python/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/postman/Python/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/postman/Python/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/postman/Python/10_problem.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/postman/Python/classes.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/postman/Python/conditional.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/postman/Python/deep_dictionary.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/postman/Python/dictionary.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/postman/Python/encapculation_practice.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/postman/Python/encapsulation.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/postman/Python/final_funtion.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/postman/Python/function.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/postman/Python/function_argument.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/postman/Python/indentation.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/postman/Python/inherit_practice.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/postman/Python/inheritance.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/postman/Python/input.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/postman/Python/list.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/postman/Python/list_elements.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/postman/Python/list_operation.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/postman/Python/list_organization.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/postman/Python/main.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/postman/Python/moduls.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/postman/Python/nesting.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/postman/Python/numbers.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/postman/Python/practice_list.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/postman/Python/project/.python-version" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/postman/Python/project/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/postman/Python/project/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/postman/Python/project/pyproject.toml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/postman/Python/project/src/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/postman/Python/project/src/project/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/postman/Python/project/src/project/main.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/postman/Python/project/src/project/pass_generator_1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/postman/Python/project/uv.lock" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/postman/Python/range.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/postman/Python/returing.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/postman/Python/slicing_and_copying.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/postman/Python/special_things.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/postman/Python/stringgg.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/postman/Python/tuples.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/postman/Python/while_iterator.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/postman/Python/while_loop.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/Fast Api.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/Fast Api.iml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
@@ -89,7 +94,7 @@
     "git-widget-placeholder": "main",
     "ignore.virus.scanning.warn.message": "true",
     "junie.onboarding.icon.badge.shown": "true",
-    "last_opened_file_path": "C:/Users/walid/OneDrive/Desktop/html/FastApi",
+    "last_opened_file_path": "C:/Users/walid/OneDrive/Desktop/works/FastApi",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
@@ -99,6 +104,11 @@
     "to.speed.mode.migration.done": "true"
   }
 }]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\walid\OneDrive\Desktop\html\FastApi\postman" />
+    </key>
+  </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
