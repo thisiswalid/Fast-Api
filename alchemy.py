@@ -45,6 +45,9 @@ class User(Base):
     password = Column("pass",String)
     otp = Column(String)
 
+    def fullname(self):
+        return f"{self.firstname} {self.lastname}"
+
 
 @app.get("/user_list")
 async def user_list():
@@ -52,3 +55,17 @@ async def user_list():
         result = await session.execute(select(User))
         data = result.scalars().all()
         return data
+
+@app.post("/each_user")
+async def each_user():
+    async with DBsession() as session:
+        result = await session.get(User,5)    #get -> 1 user
+        return result.firstname
+
+@app.post("/create_user")
+async def create_user():
+    async with DBsession() as session:
+        user = User(firstname= "abc", lastname= "def", email= "", mobile= "123", password= "44", otp= "3939")
+        session.add(user)
+        await session.commit()
+        return {"status": "created"}
