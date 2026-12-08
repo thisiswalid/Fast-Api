@@ -34,8 +34,8 @@ async def db_chek():
 #     Column("otp", String),
 # )
 
-Base =declarative_base()
-class User(Base):
+DBModel =declarative_base()
+class User(DBModel):
     __tablename__ = "users"
     id = Column(Integer, primary_key=True)
     firstname = Column(String)
@@ -59,8 +59,8 @@ async def user_list():
 @app.post("/each_user")
 async def each_user():
     async with DBsession() as session:
-        result = await session.get(User,5)    #get -> 1 user
-        return result.firstname
+        result = await session.get(User,1)    #get -> 1 user
+        return result.password
 
 @app.post("/create_user")
 async def create_user():
