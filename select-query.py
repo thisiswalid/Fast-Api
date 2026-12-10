@@ -23,13 +23,13 @@ class UserDB(DBModel):
     description = Column(Text)
     search_vector = Column(TSVECTOR)
 
-    @app.get("/product/{id}")
-    async def get_product(id: int):
-        async with DBSession() as session:
-            query = select(UserDB).where(UserDB.id == id)
-            data = await session.execute(query)
-            result = data.scalars().first()
-            return result
+@app.get("/product/{id}")
+async def get_product(id: int):
+    async with DBSession() as session:
+        query = select(UserDB).where(UserDB.id == id)
+        data = await session.execute(query)
+        result = data.scalars().first()
+        return result
 
 @app.get("/products")
 async def get_all_products():
@@ -38,3 +38,5 @@ async def get_all_products():
         data = await session.execute(query)
         result = data.scalars().all()
         return result
+
+
