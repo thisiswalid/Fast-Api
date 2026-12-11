@@ -1,5 +1,5 @@
 from fastapi import FastAPI
-from sqlalchemy import Column, String, Integer, Numeric, Text, select, DateTime
+from sqlalchemy import Column, String, Integer, func, select, DateTime, cast, Numeric
 from sqlalchemy.orm import declarative_base
 from sqlalchemy.ext.asyncio import async_sessionmaker, create_async_engine
 from  datetime import datetime
@@ -34,3 +34,24 @@ async def date_filter(date_string: str):
         query = select(UserDB).where(UserDB.created_at >= date_obj)
         data = await session.execute(query)
         return data.scalars().all()
+
+#aggregation
+@app.get("/products-stats")
+async def get_stats():
+    async with DBSession() as session:
+        query = select(
+            func.count(UserDB.id),
+            func.avg(cast(UserDB.price, Numeric)),
+            func.max(cast(UserDB.price, Numeric)),
+            func.min(cast(UserDB.price, Numeric)),
+            func.sum(cast(UserDB.price, Numeric)),
+        )
+        data = await session.execute(query)
+        row = data.one()
+        return {
+            "count": row[0],
+            "avg": row[1],
+            "max": row[2],
+            "min": row[3],
+            "sum": row[4],
+        }
