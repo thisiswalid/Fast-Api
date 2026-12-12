@@ -5,10 +5,9 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="45118861-4ded-45c7-8de9-9a3d6d46e46f" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/limit-ofset.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/row-sql.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/update.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/delete.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/update.py" beforeDir="false" afterPath="$PROJECT_DIR$/update.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />

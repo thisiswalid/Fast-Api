@@ -1,6 +1,4 @@
 from pydantic import BaseModel
-from sqlalchemy.orm import session
-
 from date_formating import UserDB
 from date_formating import DBSession
 from sqlalchemy import select, text, update
