@@ -1,7 +1,13 @@
+
 from typing import Optional
 from decimal import Decimal
-from pydantic import  BaseModel, Field
+from pydantic import BaseModel, Field, EmailStr, HttpUrl, AnyUrl, IPvAnyAddress, FilePath, DirectoryPath
+from sqlalchemy import Enum
 
+
+class Unit(str, Enum):
+    KG = "kg"
+    PCS = "pcs"
 
 class Validaion(BaseModel):
     name : str = Field(min_length=3, max_length=20)
@@ -11,3 +17,10 @@ class Validaion(BaseModel):
     # stock: int  = Field(gt = 1, lt=1000, le = 999)
     stock : Optional[int] = Field(ge=0, max_length=999, default=None)
     description : Optional[str] = None
+    # unit : Unit
+    email : EmailStr
+    website : HttpUrl
+    portfolio_url : AnyUrl
+    server : IPvAnyAddress
+    resume_file : FilePath
+    upload_directory : DirectoryPath

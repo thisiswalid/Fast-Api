@@ -5,13 +5,8 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="45118861-4ded-45c7-8de9-9a3d6d46e46f" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/pydantic-validation/database.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/pydantic-validation/main.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/pydantic-validation/model.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/pydantic-validation/schema.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/Fast Api.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/Fast Api.iml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/pydantin-validation/main.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pydantic-validation/schema.py" beforeDir="false" afterPath="$PROJECT_DIR$/pydantic-validation/schema.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
