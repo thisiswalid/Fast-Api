@@ -5,7 +5,7 @@
       <sourceFolder url="file://$MODULE_DIR$/project" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/project/api/v1" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/SQLalchemy" isTestSource="false" />
-      <sourceFolder url="file://$MODULE_DIR$/pydantic-validation" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/pydantic_validation" isTestSource="false" />
       <excludeFolder url="file://$MODULE_DIR$/.venv" />
       <excludeFolder url="file://$MODULE_DIR$/postman/Python/.venv" />
       <excludeFolder url="file://$MODULE_DIR$/postman/Python/project/.venv" />

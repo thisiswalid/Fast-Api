@@ -5,8 +5,14 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="45118861-4ded-45c7-8de9-9a3d6d46e46f" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/view_task/task.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/Fast Api.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/Fast Api.iml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/pydantic-validation/schema.py" beforeDir="false" afterPath="$PROJECT_DIR$/pydantic-validation/schema.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/SQLalchemy/row-sql.py" beforeDir="false" afterPath="$PROJECT_DIR$/SQLalchemy/row-sql.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pydantic-validation/database.py" beforeDir="false" afterPath="$PROJECT_DIR$/pydantic_validation/database.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pydantic-validation/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/pydantic_validation/main.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pydantic-validation/model.py" beforeDir="false" afterPath="$PROJECT_DIR$/pydantic_validation/model.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pydantic-validation/schema.py" beforeDir="false" afterPath="$PROJECT_DIR$/pydantic_validation/schema.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
